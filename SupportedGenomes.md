@@ -1,8 +1,8 @@
 # Compiled reference genomes
 
-All archive files can be downloaded in this Google drive folder: https://drive.google.com/folderview?id=0B1PVLadG_dCKNEsybkh5TE9XZ1E&usp=sharing
+All genome files can be downloaded in this Google drive folder: [ngs.plot genome folder](https://drive.google.com/folderview?id=0B1PVLadG_dCKNEsybkh5TE9XZ1E&usp=sharing)
 
-Please request new genomes in this post: https://groups.google.com/forum/?fromgroups#!topic/ngsplot-discuss/GyoacAzV7jM
+Please request new genomes in this post: [request your genome files](https://groups.google.com/forum/?fromgroups#!topic/ngsplot-discuss/GyoacAzV7jM)
 
 We should be able to get them compiled in short time!
 
