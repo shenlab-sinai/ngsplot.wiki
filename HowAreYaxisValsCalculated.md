@@ -4,8 +4,8 @@
 1. The short reads that are overlapping the extended regions are retrieved from BAM files;
 1. Coverage (or depth) at single base resolution are calculated by extending each short read to the length of the fragment;
 1. Normalize the coverage vectors by their lengths:
-..* If the algorithm is spline: the coverage vector is fit to a spline and then 101 points are sampled at equal interval;
-..* If the algorithm is bin: the coverage vector is separated into 101 equal-sized bins and the averaged value for each bin is calculated;
+  * If the algorithm is spline: the coverage vector is fit to a spline and then 101 points are sampled at equal interval;
+  * If the algorithm is bin: the coverage vector is separated into 101 equal-sized bins and the averaged value for each bin is calculated;
 1. The negative values in the coverage vectors are forced to zeros (This is caused by spline fit);
 1. Each value is normalized by library size using: `val = val / libsize * 1e6`;
 1. If the setting is bam-pair, repeat the above procedure for the background bam file; The `final value = log2(foreground value / background value)` with pseudo count used to avoid division by zeros;
