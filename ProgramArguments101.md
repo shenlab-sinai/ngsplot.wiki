@@ -2,7 +2,7 @@
 ## Mandatory arguments ##
 | **Argument** | **Explanation** | **Accepted value and notes** |
 |:-------------|:----------------|:-----------------------------|
-| **-G** | Genome name | currently supported: see wiki page ("ID" column) https://code.google.com/p/ngsplot/wiki/SupportedGenomes |
+| **-G** | Genome name | currently supported: see wiki page ("ID" column) [SupportedGenomes](https://github.com/shenlab-sinai/ngsplot/wiki/SupportedGenomes) |
 | **-R** | Genomic regions to plot | tss, tes, genebody, exon, cgi, enhancer, dhs or bed(custom regions) |
 | **-C** | Bam file or a configuration file for multiple plot | Configuration file must end with ".txt" (See config.example.txt). A new function allows you to specify a bam pair like: A.bam:B.bam. A bam-pair can be used to represent antibody target vs. DNA input or IgG control. ngs.plot will calculate log2 ratios and plot them using appropriate colors. |
 | **-O** | Name of output | Multiple files will be generated with appropriate suffixes added, including two PDFs of average profile and heatmap and a zip file of result data. |
@@ -16,7 +16,7 @@
 ## Coverage-generation parameters ##
 | **Argument** | **Explanation** | **Accepted value and notes** |
 |:-------------|:----------------|:-----------------------------|
-| **-F** | Further information provided to select database table or plottype | This is a string of description separated by comma. E.g. protein\_coding,K562,rnaseq (order of descriptors does not matter) means coding genes in K562 cell line drawn in rnaseq mode. See Wiki page: https://code.google.com/p/ngsplot/wiki/UseFurtherInfo |
+| **-F** | Further information provided to select database table or plottype | This is a string of description separated by comma. E.g. protein\_coding,K562,rnaseq (order of descriptors does not matter) means coding genes in K562 cell line drawn in rnaseq mode. See Wiki page: [UseFurtherInfo](https://github.com/shenlab-sinai/ngsplot/wiki/UseFurtherInfo) |
 | **-D** | Gene database | ensembl (default), refseq. |
 | **-L** | Flanking region size | Size in bps. By default, when -R=tss, tes, genebody, -L=2000; when -R=exon, cgi, -L=500; when -R=`*`.bed, -L=1000. Will override flanking region factor. |
 | **-N** | Flanking region factor | When chosen, the flanking region size equals to the interval size times flanking factor. It can be any numeric value. This allows the flanking region size to change dynamically and may create plots that look more "natural". |
