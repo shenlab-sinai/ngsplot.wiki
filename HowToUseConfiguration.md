@@ -1,6 +1,6 @@
 A config file is composed with one profile per line. Each profile contains fields that are separated by TAB. The whole file may contain 3 to 5 columns. The first 3 columns are required while the other 2 are optional.
 
-The use of gene lists is explained in this wiki: https://code.google.com/p/ngsplot/wiki/HowtoMakeThingsRight OR use `-1` for the whole genome. You can also use BED files in this column.
+The use of gene lists is explained in this wiki: [HowtoMakeThingsRight](https://github.com/shenlab-sinai/ngsplot/wiki/HowtoMakeThingsRight) OR use `-1` for the whole genome. You can also use BED files in this column.
 
 The Bam column may contain a bam file or a bam-pair. Correspondingly, the Fragment Length column may also be a single integer or an integer pair like `150:300`.
 
