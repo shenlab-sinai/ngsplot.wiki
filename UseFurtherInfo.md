@@ -34,30 +34,30 @@ are the same. Do NOT feel nervous for making typos or inputting wrong combinatio
 
 Here are the available values you can use in ngs.plot:
 
-**Gene Type**
+### Gene Type
 |protein_coding(default) |pseudogene |lincRNA |miRNA |misc(everything else)|
 |:------------------------|:----------|:-------|:-----|:--------------------|
 
-**Exon Type**
+### Exon Type
 |canonical(default) |altAcceptor |altBoth |altDonor |polyA |promoter |variant|
 |:------------------|:-----------|:-------|:--------|:-----|:--------|:------|
 
-**CGI & DHS classification**
+###CGI & DHS classification
 |ProximalPromoter(default) |Promoter1k |Promoter3k |Genebody |Genedesert |OtherIntergenic |Pericentromere |Subtelomere|
 |:-------------------------|:----------|:----------|:--------|:----------|:---------------|:--------------|:----------|
 
-**Human cell line**
+### Human cell line
 
-dhs
+#### dhs
 
 |H1hesc(default) |A549 |Gm12878 |Helas3 |Hepg2 |Hmec |Hsmm |Hsmmtube |Huvec |K562 |Lncap |Mcf7 |Nhek |Th1|
 |:---------------|:----|:-------|:------|:-----|:----|:----|:--------|:-----|:----|:-----|:----|:----|:--|
 
-enhancer
+#### enhancer
 
 |H1hesc(default) |Gm12878 |Hepg2 |Hmec |Hsmm |Huvec |K562 |Nhek |Nhlf|
 |:---------------|:-------|:-----|:----|:----|:-----|:----|:----|:---|
 
-**Mouse tissue(enhancer)**
+### Mouse tissue (enhancer only)
 |mESC(default) |boneMarrow |cerebellum |cortex |heart |intestine |kidney |liver |lung |MEF |olfactoryBulb |placenta |spleen |testes |thymus|
 |:-------------|:----------|:----------|:------|:-----|:---------|:------|:-----|:----|:---|:-------------|:--------|:------|:------|:-----|
