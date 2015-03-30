@@ -1,24 +1,24 @@
 # Arguments specific to ngs.plot.r
-## Mandatory arguments ##
+## Mandatory arguments
 | **Argument** | **Explanation** | **Accepted value and notes** |
 |:-------------|:----------------|:-----------------------------|
 | **-G** | Genome name | currently supported: see wiki page ("ID" column) [SupportedGenomes](https://github.com/shenlab-sinai/ngsplot/wiki/SupportedGenomes) |
 | **-R** | Genomic regions to plot | tss, tes, genebody, exon, cgi, enhancer, dhs or bed(custom regions) |
-| **-C** | Bam file or a configuration file for multiple plot | Configuration file must end with ".txt" (See config.example.txt). A new function allows you to specify a bam pair like: A.bam:B.bam. A bam-pair can be used to represent antibody target vs. DNA input or IgG control. ngs.plot will calculate log2 ratios and plot them using appropriate colors. |
+| **-C** | Bam file or a configuration file for multiple plot | For an example, see `config.example.txt`. For details, refer to the wiki: [HowToUseConfiguration](https://github.com/shenlab-sinai/ngsplot/wiki/HowToUseConfiguration) |
 | **-O** | Name of output | Multiple files will be generated with appropriate suffixes added, including two PDFs of average profile and heatmap and a zip file of result data. |
 
-## Parameters that can be provided here or in configuration file for multiplot ##
+## Parameters that can be provided here or in configuration file for multiplot
 | **Argument** | **Explanation** | **Accepted value and notes** |
 |:-------------|:----------------|:-----------------------------|
 | **-E** | Gene list to subset regions OR bed file for custom region | If no list is given, the whole genome will be plotted. A text file should be provided with each gene ID or symbol per line. Both gene symbols and Ensembl IDs are accepted. You can also provide transcript IDs and even mix them with gene symbols/IDs. When use -R bed, you can also supply your own bed file here. |
-| **-T** | Image title | The title will be shown in the figure legend. Default=Noname.|
+| **-T** | Image title | The title will be shown in the figure legend (Default=Noname).|
 
-## Coverage-generation parameters ##
+## Coverage-generation parameters
 | **Argument** | **Explanation** | **Accepted value and notes** |
 |:-------------|:----------------|:-----------------------------|
-| **-F** | Further information provided to select database table or plottype | This is a string of description separated by comma. E.g. protein\_coding,K562,rnaseq (order of descriptors does not matter) means coding genes in K562 cell line drawn in rnaseq mode. See Wiki page: [UseFurtherInfo](https://github.com/shenlab-sinai/ngsplot/wiki/UseFurtherInfo) |
+| **-F** | Further information provided to select database table or plottype | This is a string of description separated by comma. E.g. protein_coding,K562,rnaseq (order of descriptors does not matter) means coding genes in K562 cell line drawn in rnaseq mode. See Wiki page: [UseFurtherInfo](https://github.com/shenlab-sinai/ngsplot/wiki/UseFurtherInfo) |
 | **-D** | Gene database | ensembl (default), refseq. |
-| **-L** | Flanking region size | Size in bps. By default, when -R=tss, tes, genebody, -L=2000; when -R=exon, cgi, -L=500; when -R=`*`.bed, -L=1000. Will override flanking region factor. |
+| **-L** | Flanking region size | Size in bps. By default, when `-R=tss, tes, genebody`, `-L=2000`; when `-R=exon, cgi`, `-L=500`; when `-R=*.bed`, `-L=1000`. Will override flanking region factor. |
 | **-N** | Flanking region factor | When chosen, the flanking region size equals to the interval size times flanking factor. It can be any numeric value. This allows the flanking region size to change dynamically and may create plots that look more "natural". |
 | **-RB** | Robust statistics fraction | The fraction of extreme values equal to this amount will be trimmed on both ends. By default, this is set to 0 (0%). Use 0.05 to remove 5% of extreme values.|
 | **-S** | Random sampling rate | Must be (0, 1]. This will randomly sample a portion of the whole genome or the gene lists. This option can be VERY useful if one just wants to get an overview in shorter time. |
@@ -49,7 +49,7 @@
 | **-SE** | Boolean tag for plotting standard errors | 0 or 1. By default, standard errors will be rendered as shaded area around each curve. |
 | **-MW** | Moving window width to smooth avg. profiles | Default=1(no smoothing). The unit of the window size is a data point. In ngs.plot, the number of data points of the X-axis is 100. A moving window width of 10 means averaging over 10% of the entire X-axis. |
 | **-H** | Opacity of shaded area | Suggested value: [0, 0.5]. This will add semi-transparent shade under each curve. |
-| **-YAS** | Y-axis scale | auto(default) or min\_val,max\_val(custom scale). |
+| **-YAS** | Y-axis scale | auto(default) or min_val,max_val(custom scale). |
 | **-LEG** | Draw legend? | Boolean to control the display of legend: 1(default) or 0. |
 | **-BOX** | Draw box around plot? | Boolean to control the display of box: 1(default) or 0. |
 | **-VLN** | Draw vertical lines? | Boolean to control the display of vertical lines(e.g., TSS and TES): 1(default) or 0. |
@@ -76,7 +76,7 @@
 |  | **local(default)** | Each individual heatmap has its own color scale. |
 |  | **region** | All heatmaps that belong to the same region have the same color scale. |
 |  | **global** | All heatmaps in the current plot have the same color scale. |
-|  | **min\_val,max\_val** | Custom color scale using a pair of numerics. E.g., 0,5 means the smallest value is 0 and the largest value is 5. |
+|  | **min_val,max_val** | Custom color scale using a pair of numerics. E.g., 0,5 means the smallest value is 0 and the largest value is 5. |
 | **-FC** | Flooding fraction | Default=0.02(2%). That means, the minimum value is truncated at 2% and the maximum value is truncated at 98%. A higher fraction results in plots that have higher brightness but are less dynamic. |
-| **-CO** | Color for heatmap | For bam-pair, use color-tri(neg\_color:`[`neu\_color`]`:pos\_color). Hint: must use R colors, such as darkgreen, yellow and blue2. The neutral color is optional(default=black). |
+| **-CO** | Color for heatmap | For bam-pair, use color-tri(neg_color:[neu_color]:pos_color). Hint: must use R colors, such as darkgreen, yellow and blue2. The neutral color is optional(default=black). |
 | **-CD** | Color distribution for heatmap | The default is 0.6. Must be a positive number. Hint: lower values give more widely spaced colors at the negative end. In other words, they shift the neutral color to positive values. If set to 1, the neutral color represents 0(i.e. no bias). If set to >1, the neutral color represents a negative value. |
