@@ -24,3 +24,7 @@ Figure 1. The numbers in red will be referenced in the text below.
 ### Replotting
 
 To replot the average profile or heatmap graphs based on the outputs from an earlier ngs.plot run, click _**NGS.PLOT V2.47.1**_ then _**replot**_ to load the replot interface (Figure 1-9). Since the zipped output file of the earlier run is already stored on the Galaxy system (Figure 1-10), simply select it for the _**Input zip file created by ngsplot**_ field in the replot form interface. Proceed to fill in the rest of the form interface information and click _**Execute**_ to run. As before, the replotting output file will also remain on the Galaxy system and appear in the right column (Figure 1-11), where it can be clicked on to view or download.
+
+### Final note
+
+This latest implementation of ngs.plot on Galaxy has been designed to be easy-to-use and intuitive. For a better understanding of the different functionalities of ngs.plot, please refer to the _**Examples**_ section of our main homepage or our ngs.plot publication.
