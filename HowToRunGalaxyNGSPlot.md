@@ -1,6 +1,6 @@
 ### The Galaxy ngs.plot interface
 ![alt text](https://github.com/shenlab-sinai/ngsplot/blob/develop/example/wiki_figures/galaxy-ngsplot-fig1.png)
-Figure 1. The numbers in red will be referenced in the text below.
+Figure 1. The Galaxy ngs.plot interface. Numbers in red will be referenced in the text below as Figure 1-_**number**_.
 
 ### Starting Galaxy-ngs.plot
 
