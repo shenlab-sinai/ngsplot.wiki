@@ -42,7 +42,7 @@ Here are the available values you can use in ngs.plot:
 |canonical(default) |altAcceptor |altBoth |altDonor |polyA |promoter |variant|
 |:------------------|:-----------|:-------|:--------|:-----|:--------|:------|
 
-###CGI & DHS classification
+### CGI & DHS classification
 |ProximalPromoter(default) |Promoter1k |Promoter3k |Genebody |Genedesert |OtherIntergenic |Pericentromere |Subtelomere|
 |:-------------------------|:----------|:----------|:--------|:----------|:---------------|:--------------|:----------|
 
